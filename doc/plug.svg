@@ -1,0 +1,234 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<svg
+   width="463"
+   height="736"
+   version="1.1"
+   id="svg30"
+   sodipodi:docname="plug.svg"
+   inkscape:version="1.2.2 (b0a8486541, 2022-12-01)"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg">
+  <defs
+     id="defs34">
+    <rect
+       x="288.32504"
+       y="251.13459"
+       width="92.996952"
+       height="15.942717"
+       id="rect343" />
+  </defs>
+  <sodipodi:namedview
+     id="namedview32"
+     pagecolor="#ffffff"
+     bordercolor="#000000"
+     borderopacity="0.25"
+     inkscape:showpageshadow="2"
+     inkscape:pageopacity="0.0"
+     inkscape:pagecheckerboard="0"
+     inkscape:deskcolor="#d1d1d1"
+     showgrid="false"
+     inkscape:zoom="1.2482663"
+     inkscape:cx="263.56556"
+     inkscape:cy="445.01722"
+     inkscape:window-width="1920"
+     inkscape:window-height="1132"
+     inkscape:window-x="0"
+     inkscape:window-y="0"
+     inkscape:window-maximized="1"
+     inkscape:current-layer="svg30" />
+  <linearGradient
+     id="s"
+     gradientUnits="userSpaceOnUse"
+     x1="114"
+     x2="282">
+    <stop
+       offset="0"
+       stop-color="#666"
+       id="stop2" />
+    <stop
+       offset=".5"
+       stop-color="#CCC"
+       id="stop4" />
+    <stop
+       offset="1"
+       stop-color="#666"
+       id="stop6" />
+  </linearGradient>
+  <linearGradient
+     id="i"
+     gradientUnits="userSpaceOnUse"
+     x1="148"
+     x2="248">
+    <stop
+       offset="0"
+       stop-color="#000"
+       id="stop9" />
+    <stop
+       offset=".5"
+       stop-color="#555"
+       id="stop11" />
+    <stop
+       offset="1"
+       stop-color="#000"
+       id="stop13" />
+  </linearGradient>
+  <path
+     fill="url(#s)"
+     d="m148,494V220q3-6 6-7l13-10q9-7 0-28l-15-41q-3-6 0-15l18-29q5-5 10-5h36q5,0 10,5l18,29q3,9 0,15l-15,41q-9,21 0,28l13,10q3,1 6,7V494M114,492h168v14H114"
+     id="path16" />
+  <path
+     stroke="#888"
+     d="m114,492h168"
+     id="path18" />
+  <path
+     fill="url(#i)"
+     d="m148,220h100v17H148m0,69h100v17H148"
+     id="path20" />
+  <rect
+     x="66"
+     y="506"
+     width="264"
+     height="300"
+     rx="26"
+     id="rect22" />
+  <text
+     font-size="48px"
+     x="280"
+     y="190"
+     id="text28"><tspan
+       sodipodi:role="line"
+       id="tspan297"
+       x="280"
+       y="190">&lt; GND<tspan
+   x="280"
+   y="290"
+   id="tspan24"></tspan></tspan><tspan
+       sodipodi:role="line"
+       x="280"
+       y="250"
+       id="tspan329" /><tspan
+       sodipodi:role="line"
+       x="280"
+       y="310"
+       id="tspan331" /><tspan
+       sodipodi:role="line"
+       id="tspan299"
+       x="280"
+       y="370"><tspan
+         x="280"
+         y="290"
+         id="tspan301"></tspan></tspan><tspan
+       sodipodi:role="line"
+       x="280"
+       y="430"
+       id="tspan303"><tspan
+         x="280"
+         y="290"
+         id="tspan305"></tspan></tspan><tspan
+       sodipodi:role="line"
+       x="280"
+       y="430"
+       id="tspan307"><tspan
+         x="280"
+         y="290"
+         id="tspan309" /></tspan></text>
+  <text
+     xml:space="preserve"
+     style="fill:#ffffff;fill-opacity:0;stroke:#ffffff"
+     x="437.52417"
+     y="170.90102"
+     id="text313"><tspan
+       sodipodi:role="line"
+       id="tspan311"
+       x="437.52417"
+       y="170.90102"></tspan><tspan
+       sodipodi:role="line"
+       id="tspan315"
+       x="437.52417"
+       y="185.90102" /><tspan
+       sodipodi:role="line"
+       x="437.52417"
+       y="200.90102"
+       id="tspan317" /><tspan
+       sodipodi:role="line"
+       x="437.52417"
+       y="215.90102"
+       id="tspan319" /><tspan
+       sodipodi:role="line"
+       x="437.52417"
+       y="230.90102"
+       id="tspan321" /><tspan
+       sodipodi:role="line"
+       x="437.52417"
+       y="245.90102"
+       id="tspan323" /><tspan
+       sodipodi:role="line"
+       x="437.52417"
+       y="260.901"
+       id="tspan325" /><tspan
+       sodipodi:role="line"
+       x="437.52417"
+       y="275.90103"
+       id="tspan327" /></text>
+  <text
+     xml:space="preserve"
+     style="fill:#ffffff;fill-opacity:0;stroke:#ffffff"
+     x="308.8945"
+     y="259.88263"
+     id="text335"><tspan
+       sodipodi:role="line"
+       id="tspan333"
+       x="308.8945"
+       y="259.88263" /></text>
+  <text
+     xml:space="preserve"
+     style="white-space:pre;inline-size:69.9471;fill:#ffffff;fill-opacity:0;stroke:#ffffff"
+     x="301.85461"
+     y="260.80768"
+     id="text339"><tspan
+       x="301.85461"
+       y="260.80768"
+       id="tspan444">&lt; GND</tspan></text>
+  <text
+     xml:space="preserve"
+     id="text341"
+     style="fill:#ffffff;stroke:#ffffff;fill-opacity:0;white-space:pre;shape-inside:url(#rect343)" />
+  <text
+     font-size="48px"
+     x="280"
+     y="190"
+     id="text367"><tspan
+       sodipodi:role="line"
+       id="tspan349"
+       x="280"
+       y="190">&lt; GND</tspan><tspan
+       sodipodi:role="line"
+       x="280"
+       y="250"
+       id="tspan351" /><tspan
+       sodipodi:role="line"
+       x="280"
+       y="310"
+       id="tspan353" /><tspan
+       sodipodi:role="line"
+       id="tspan357"
+       x="280"
+       y="370" /><tspan
+       sodipodi:role="line"
+       x="280"
+       y="290"
+       id="tspan365"><tspan
+         x="280"
+         y="290"
+         id="tspan359">&lt;TX</tspan></tspan><tspan
+       sodipodi:role="line"
+       x="280"
+       y="350"
+       id="tspan375" /><tspan
+       sodipodi:role="line"
+       x="280"
+       y="410"
+       id="tspan373">&lt;RX</tspan></text>
+</svg>
