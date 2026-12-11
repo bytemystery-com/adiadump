@@ -22,8 +22,8 @@ Using 5 V may damage the blood glucose meter.**
 
 ## How to use
 
-Start AdiaDump from a terminal with
-`go run .`
+After downloading and extracting the zip file Start AdiaDump from a terminal with  
+`go run .` in the project folder.  
 First, select the serial port connected to your blood glucose meter:
 
 ![alt text](/doc/dev_select.jpg "Device select")
