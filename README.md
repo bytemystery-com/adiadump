@@ -1,6 +1,6 @@
 # AdiaDump
 
-AdiaDump is a personal project for downloading stored blood glucose readings from an Adia blood glucose meter and saving them to a CSV file.
+AdiaDump is a personal project written in [Go](https://go.dev/) for downloading stored blood glucose readings from an Adia blood glucose meter and saving them to a CSV file.
 
 ![alt text](/doc/device.jpg "Device")
 
@@ -22,7 +22,8 @@ Using 5 V may damage the blood glucose meter.**
 
 ## How to use
 
-Start AdiaDump from a terminal.  
+Start AdiaDump from a terminal with
+`go run .`
 First, select the serial port connected to your blood glucose meter:
 
 ![alt text](/doc/dev_select.jpg "Device select")
